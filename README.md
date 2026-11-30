@@ -40,16 +40,20 @@
   </thead>
   <tbody>
     <tr>
-  <td><a href="https://github.com/vinod-codes/AWS-EKS_Terraform"><b>AWS-EKS Terraform</b></a></td>
-  <td>Provision an Amazon EKS (Kubernetes) infrastructure using Terraform — includes VPC, nodes, IAM roles, and networking for real-world cloud deployments.</td>
+  <td><a href="https://github.com/vinod-codes/food-delivery-devsecops-pipeline"><b>FoodFleet DevSecOps Pipeline</b></a></td>
+  <td>Food delivery demo app with a DevSecOps CI/CD pipeline using Terraform, Jenkins, SonarQube, Trivy, Docker and AWS EC2.</td>
 </tr>
 <tr>
-  <td><a href="https://github.com/vinod-codes/CI-CD_EKS-GitHub_Actions"><b>CI/CD on EKS using GitHub Actions</b></a></td>
-  <td>Complete DevOps pipeline: automated build, test, and deploy of a Node.js application to an EKS cluster using GitHub Actions and Terraform.</td>
+  <td><a href="https://github.com/vinod-codes/aws-two-tier-infrastructure-terraform"><b>Two-Tier AWS Infrastructure (Terraform)</b></a></td>
+  <td>Two-tier AWS infrastructure with Terraform: custom VPC, Application Load Balancer, EC2 Auto Scaling and a private RDS database.</td>
 </tr>
 <tr>
-  <td><a href="https://github.com/vinod-codes/cloud-native-monitoring-app"><b>Cloud-Native Monitoring App</b></a></td>
-  <td>Monitoring platform for Kubernetes: containerized Python app deployed to EKS with integrated Prometheus and Grafana for observability.</td>
+  <td><a href="https://github.com/vinod-codes/jenkins-argocd-gitops-pipeline"><b>Jenkins + ArgoCD GitOps Pipeline</b></a></td>
+  <td>Jenkins, SonarQube and ArgoCD GitOps pipeline: Java app with Maven, Docker, Helm chart and automated GitOps deployment to Kubernetes.</td>
+</tr>
+<tr>
+  <td><a href="https://github.com/vinod-codes/jenkins-argocd-kubernetes-deployment"><b>Jenkins + ArgoCD Kubernetes Deployment</b></a></td>
+  <td>Deploy a Java app to Kubernetes with Jenkins and ArgoCD GitOps: CI pipeline, Kubernetes manifests and automated GitOps sync.</td>
 </tr>
 
   </tbody>
