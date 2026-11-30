@@ -82,43 +82,6 @@ I learned a lot by studying his projects, and they helped me build and improve s
 Really appreciate his effort in sharing high-quality work with the community.
 
 
-## 🌐 DevOps Learning Hub
-
-> [!IMPORTANT]
->
-> Empowering DevOps & Cloud Learners — One Resource at a Time
-
-<table>
-<tr>
-<td width="50%">
-
-### 📚 Learning Resources
-- [💻 Real-Time Projects Hub](https://projects.prodevopsguytech.com) - Hands-on DevOps projects from beginner to advanced
-- [📚 Ultimate Docs Portal](https://docs.prodevopsguytech.com) - 900+ curated DevOps learning materials
-- [📦 Repositories Central](https://repos.prodevopsguytech.com) - Collection of scripts, infrastructure code & prep content
-- [🧭 Jobs Portal](https://jobs.prodevopsguytech.com) - Find your next DevOps career opportunity
-- [📰 DevOps Blog](https://blog.prodevopsguytech.com) - Deep dives into DevOps practices & tutorials
-- [☁️ Cloud Blog](https://cloud.prodevopsguytech.com) - Cloud architecture & implementation guides
-- [🐳 Docker to Kubernetes](https://dockertokubernetes.live) - Master containerization journey
-- [🔬 DevOps Engineering Lab](https://www.devops-engineering.site) - Hands-on CI/CD & automation
-- [🛠️ DevOps Tool Guides](https://www.devopsguides.site) - Setup & installation guides
-- [📑 DevOps Cheatsheet](https://cheatsheet.prodevopsguytech.com) - Comprehensive tools & practices
-
-</td>
-<td width="50%">
-
-### 🎯 my Mission
-DevOps knowledge should be accessible to everyone. We believe in:
-- 🔓 Breaking down paywalls
-- 🛠️ Learning by building
-- 🤝 Community-driven growth
-- 📈 Continuous improvement
-- 🌟 Practical experience
-
-</td>
-</tr>
-</table>
-
 ## 🤝 Connect With Me
 
 <div align="center">
