@@ -1,40 +1,34 @@
-<div align="center">🚀  VINOD GURUSWAMY  </div>
+# <div align="center">🚀 **DEVOPS BY VINOD**</div>
 
 <div align="center">
-
-[![Digital Marketing Executive | Meta Ads | SEO | Content](https://img.shields.io/badge/Digital_Marketing_Executive_%7C_Meta_Ads_%7C_SEO_%7C_Content-0A0A0A?style=for-the-badge)](https://vinuify.tech)
+  
+[![DevOps Engineer | Cloud | Automation | Kubernetes | CI/CD](https://img.shields.io/badge/DevOps_Engineer_%7C_Cloud_%7C_Automation_%7C_Kubernetes_%7C_CI/CD-0A0A0A?style=for-the-badge&logo=devops&logoColor=white)](https://bytebyvinod.vercel.app/)
 
 <img src="https://i.postimg.cc/MZM7CdhW/Blue-Geometric-Illustration-Graphic-Designer-Linked-In-Banner-2.png" alt="aboutme" width="800px" style="border-radius: 40px;">
 
 </div>
 
 <div align="center">
-
   <p><strong>Hey there!</strong> 👋<br>
-  I'm Vinod, a Digital Marketing Executive from Bengaluru. I run Meta lead ads, SEO, content and social media for real businesses — and I'm learning DevOps and contributing to open source every day.<br>
+  I'm Vinod, a DevOps enthusiast who learned everything from open source resources and the amazing tech community.<br>
   </p>
-
 </div>
 
 ---
 
 ## 💫 About Me
 
-- 💼 Digital Marketing Executive — 1 year 11 months of hands-on marketing work: Meta lead ads, SEO, content writing, social media management
-- 🎓 HubSpot certified: Social Media Marketing and Email Marketing
-- 📍 Bengaluru, India — open to full-time marketing roles, immediate joiner
-- 🌱 Learning DevOps hands on, building small projects locally to learn the tools
+- 🌱 Self-taught DevOps Engineer, learning from open source and community resources
+- 💡 Passionate about automation, cloud, and building scalable solutions
 - 🤝 Always open to collaboration and sharing knowledge
-- 🌐 My work: [vinuify.tech](https://vinuify.tech)
+- 🙏 Inspired and guided by the open source community
 
 ---
 
 ## 🚀 Projects
 
 <div align="center">
-
   <img src="https://i.postimg.cc/zXTcrJ9X/Blue-Geometric-Illustration-Graphic-Designer-Linked-In-Banner-1-1.png" alt="Blue-Geometric-Illustration-Graphic-Designer-Linked-In-Banner-1" width="800px" style="border-radius: 40px;">
-
 </div>
 
 <table align="center">
@@ -61,26 +55,7 @@
   <td><a href="https://github.com/vinod-codes/jenkins-argocd-kubernetes-deployment"><b>Jenkins + ArgoCD Kubernetes Deployment</b></a></td>
   <td>Deploy a Java app to Kubernetes with Jenkins and ArgoCD GitOps: CI pipeline, Kubernetes manifests and automated GitOps sync.</td>
 </tr>
-<tr>
-  <td><a href="https://github.com/vinod-codes/wisecow-devops-accuknox"><b>Wisecow — AccuKnox assignment</b></a></td>
-  <td>AccuKnox DevOps trainee assignment: Wisecow app containerised with Docker.</td>
-</tr>
-<tr>
-  <td><a href="https://github.com/vinod-codes/cloud-posture-dashboard"><b>Cloud Posture Dashboard</b></a></td>
-  <td>AccuKnox product-management assignment: a dashboard for cloud security posture.</td>
-</tr>
-<tr>
-  <td><a href="https://github.com/vinod-codes/python-data-toolkit"><b>Python Data Toolkit</b></a></td>
-  <td>Small Python tools for checking and cleaning data files.</td>
-</tr>
-<tr>
-  <td><a href="https://github.com/vinod-codes/lane-lens"><b>Lane Lens</b></a></td>
-  <td>Checks a set of rows against a rule and reports what passed and what failed.</td>
-</tr>
-<tr>
-  <td><a href="https://github.com/vinod-codes/rupee-radar"><b>Rupee Radar</b></a></td>
-  <td>Audits a price list for mistakes.</td>
-</tr>
+
   </tbody>
 </table>
 
@@ -88,27 +63,19 @@
 
 ## 🧰 Skills
 
-- **Marketing:** Meta Ads, SEO, Content Writing, Social Media Management, Google Search Console, Google Analytics, Canva, DaVinci Resolve
-- **Languages:** Python, JavaScript, Bash, YAML
-- **Tools I have used in my own learning projects:** Docker, Terraform, Jenkins, GitHub Actions, Linux, Git
-
----
-
-## 🌱 Open Source
-
-- I contribute to real projects every day — bug fixes with tests, not typo edits
-- My merged pull requests: [github.com/search?q=author%3Avinod-codes+type%3Apr+is%3Amerged](https://github.com/search?q=author%3Avinod-codes+type%3Apr+is%3Amerged)
+- **Languages:** Python, Bash, YAML, TypeScript, JavaScript
+- **Cloud:** AWS (EC2, EKS, ECS Fargate, ECR, S3, IAM, VPC), Oracle Cloud (OCI)
+- **DevOps:** Terraform, Docker, Kubernetes, Jenkins, ArgoCD, Helm, GitHub Actions
+- **Web:** HTML, CSS, React
+- **Tools:** Git, GitHub, Linux, SonarQube, Trivy
 
 ---
 
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinod-guruswamy)
-
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinod-codes)
-
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinod.k.network@outlook.com)
-
 [![Website](https://img.shields.io/badge/Website-vinuify.tech-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vinuify.tech)
 
 ---
@@ -118,27 +85,33 @@
 <div align="center">
 
 ### Cloud & Platforms
-
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 ### DevOps & CI/CD
-
 ![Jenkins](https://img.shields.io/badge/Jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white)
-
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-
 ![Terraform](https://img.shields.io/badge/Terraform-%235835CC.svg?style=for-the-badge&logo=terraform&logoColor=white)
 
-### Containers
-
+### Containers & Orchestration
 ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-%232C5263.svg?style=for-the-badge&logo=helm&logoColor=white)
+
+</div>
+
+
+<div align="center">
+
+> [!TIP]
+>
+> If you find my work valuable, consider supporting me! Your support helps create more DevOps content and projects.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinod-codes)
 
 </div>
 
 ---
 
 <div align="center">
-
   <img src="https://imgur.com/meVJnmd.png" alt="Footer Banner" width="800px">
-
 </div>
