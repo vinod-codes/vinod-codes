@@ -1,4 +1,4 @@
-<div align="center">🚀 **VINOD GURUSWAMY**</div>
+<div align="center">🚀  VINOD GURUSWAMY  </div>
 
 <div align="center">
 
