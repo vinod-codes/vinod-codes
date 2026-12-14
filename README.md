@@ -1,8 +1,8 @@
-# <div align="center">🚀 **SRE BY VINOD**</div>
+# <div align="center">🚀 **SDE BY VINOD**</div>
 
 <div align="center">
   
-[![Site Reliability Engineer | Prometheus | Grafana | Kubernetes | AWS](https://img.shields.io/badge/Site_Reliability_Engineer_%7C_Prometheus_%7C_Grafana_%7C_Kubernetes_%7C_AWS-0A0A0A?style=for-the-badge&logo=prometheus&logoColor=white)](https://vinod-devops-portfolio.vercel.app/)
+[![Software Development Engineer | Python | React | AWS | Kubernetes](https://img.shields.io/badge/Software_Development_Engineer_%7C_Python_%7C_React_%7C_AWS_%7C_Kubernetes-0A0A0A?style=for-the-badge&logo=python&logoColor=white)](https://vinod-devops-portfolio.vercel.app/)
 
 <img src="https://i.postimg.cc/MZM7CdhW/Blue-Geometric-Illustration-Graphic-Designer-Linked-In-Banner-2.png" alt="aboutme" width="800px" style="border-radius: 40px;">
 
@@ -10,7 +10,7 @@
 
 <div align="center">
   <p><strong>Hey there!</strong> 👋<br>
-  I'm Vinod, a Site Reliability Engineer who builds reliable systems with monitoring, automation and Kubernetes — learned from open source resources and the amazing tech community.<br>
+  I'm Vinod, a Software Development Engineer who builds web applications and automation with Python and React — learned from open source resources and the amazing tech community.<br>
   </p>
 </div>
 
@@ -18,8 +18,8 @@
 
 ## 💫 About Me
 
-- 🌱 Site Reliability Engineer focused on reliability, observability and automation
-- 💡 Passionate about monitoring, alerting, automation, and keeping systems reliable
+- 🌱 Software Development Engineer focused on Python, React, and building reliable software
+- 💡 Passionate about clean code, automation, cloud, and open source
 - 🤝 Always open to collaboration and sharing knowledge
 - 🙏 Inspired and guided by the open source community
 
