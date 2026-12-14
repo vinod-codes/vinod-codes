@@ -1,8 +1,8 @@
-# <div align="center">🚀 **DEVOPS BY VINOD**</div>
+# <div align="center">🚀 **SRE BY VINOD**</div>
 
 <div align="center">
   
-[![DevOps Engineer | Cloud | Automation | Kubernetes | CI/CD](https://img.shields.io/badge/DevOps_Engineer_%7C_Cloud_%7C_Automation_%7C_Kubernetes_%7C_CI/CD-0A0A0A?style=for-the-badge&logo=devops&logoColor=white)](https://vinod-devops-portfolio.vercel.app/)
+[![Site Reliability Engineer | Prometheus | Grafana | Kubernetes | AWS](https://img.shields.io/badge/Site_Reliability_Engineer_%7C_Prometheus_%7C_Grafana_%7C_Kubernetes_%7C_AWS-0A0A0A?style=for-the-badge&logo=prometheus&logoColor=white)](https://vinod-devops-portfolio.vercel.app/)
 
 <img src="https://i.postimg.cc/MZM7CdhW/Blue-Geometric-Illustration-Graphic-Designer-Linked-In-Banner-2.png" alt="aboutme" width="800px" style="border-radius: 40px;">
 
@@ -10,7 +10,7 @@
 
 <div align="center">
   <p><strong>Hey there!</strong> 👋<br>
-  I'm Vinod, a DevOps enthusiast who learned everything from open source resources and the amazing tech community.<br>
+  I'm Vinod, a Site Reliability Engineer who builds reliable systems with monitoring, automation and Kubernetes — learned from open source resources and the amazing tech community.<br>
   </p>
 </div>
 
@@ -18,8 +18,8 @@
 
 ## 💫 About Me
 
-- 🌱 Self-taught DevOps Engineer, learning from open source and community resources
-- 💡 Passionate about automation, cloud, and building scalable solutions
+- 🌱 Site Reliability Engineer focused on reliability, observability and automation
+- 💡 Passionate about monitoring, alerting, automation, and keeping systems reliable
 - 🤝 Always open to collaboration and sharing knowledge
 - 🙏 Inspired and guided by the open source community
 
