@@ -1,4 +1,4 @@
-# <div align="center">🚀 **SDE BY VINOD**</div>
+# <div align="center">🚀 **VINOD**</div>
 
 <div align="center">
   
