@@ -2,7 +2,7 @@
 
 <div align="center">
   
-[![Software Development Engineer | Python | React | AWS | Kubernetes](https://img.shields.io/badge/Software_Development_Engineer_%7C_Python_%7C_React_%7C_AWS_%7C_Kubernetes-0A0A0A?style=for-the-badge&logo=python&logoColor=white)](https://vinod-devops-portfolio.vercel.app/)
+[![Software Development Engineer | Python | React | AWS | Kubernetes](https://img.shields.io/badge/Software_Development_Engineer_%7C_Python_%7C_React_%7C_AWS_%7C_Kubernetes-0A0A0A?style=for-the-badge&logo=python&logoColor=white)](https://vinod.is-a.dev/)
 
 <img src="https://i.postimg.cc/MZM7CdhW/Blue-Geometric-Illustration-Graphic-Designer-Linked-In-Banner-2.png" alt="aboutme" width="800px" style="border-radius: 40px;">
 
@@ -77,7 +77,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vinod-guruswamy)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vinod-codes)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vinod.k.network@outlook.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-vinod--devops--portfolio.vercel.app-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vinod-devops-portfolio.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-vinod--devops--portfolio.vercel.app-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://vinod.is-a.dev)
 
 ---
 
