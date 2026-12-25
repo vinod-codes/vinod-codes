@@ -10,7 +10,7 @@
 
 <div align="center">
   <p><strong>Hey there!</strong> 👋<br>
-  I'm Vinod, a Software Development Engineer who builds web applications and automation with Python and React — learned from open source resources and the amazing tech community.<br>
+  I'm Vinod, a Software Development Engineer who builds web applications and automation with Python and React, Node.js, AWS, Docker, and CI/CD, based in Bengaluru.<br>
   </p>
 </div>
 
@@ -18,11 +18,8 @@
 
 ## 💫 About Me
 
-- 🌱 Software Development Engineer focused on Python, React, and building reliable software
-- 💡 Passionate about clean code, automation, cloud, and open source
-- 🔧 Open-source contributor with merged pull requests in pylint, dnspython, docket, and watchdog
-- 🤝 Always open to collaboration and sharing knowledge
-- 🙏 Inspired and guided by the open source community
+- 🌱 Software Development Engineer focused on Python, React, Node.js, AWS, Docker, and CI/CD
+- 💡 Passionate about clean code, automation, and cloud | 📍 Based in Bengaluru | Portfolio: [vinod.is-a.dev](https://vinod.is-a.dev)
 
 ---
 
@@ -67,7 +64,7 @@
 - **Languages:** Python, Bash, YAML, TypeScript, JavaScript
 - **Cloud:** AWS (EC2, EKS, ECS Fargate, ECR, S3, IAM, VPC)
 - **DevOps:** Terraform, Docker, Kubernetes, Jenkins, ArgoCD, Helm, GitHub Actions
-- **Web:** HTML, CSS, React
+- **Web:** Node.js, HTML, CSS, React
 - **Tools:** Git, GitHub, Linux, SonarQube, Trivy
 
 ---
